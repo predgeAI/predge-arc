@@ -90,6 +90,8 @@ offline) through validator, bond, ERC-8183 job and settlement: 8/8 transactions 
 and [payForRoute](https://explorer.arc.io/tx/0x1628b4926207083bb4b5c3cd0b19b5f438087eeb1a9c8123cf1f0f3c06895dff).
 Receipts: `deployments/arc-mainnet/live-loop-*.json`.
 
+**Old signing key.** The signals in `deployments/arc-mainnet/live-loop-*.json` (September 2026) were signed by Predge key `13fa3d18a369e6c7`. That key was revoked on 21 October 2026 (reason in the [key registry](https://api.predge.io/.well-known/predge-keys.json): Railway environment variable breach). The records are kept unchanged as history. A current verifier rejects them, so do not rely on their signatures.
+
 ## Agent settlement stack — live on Arc testnet (chainId 5042002)
 
 | Contract | Address | What |
